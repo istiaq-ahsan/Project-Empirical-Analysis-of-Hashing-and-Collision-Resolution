@@ -1,0 +1,21 @@
+Phase,Dataset,Algorithm,N,K,TimeMs
+Phase1,Random,Insertion Sort,50,0,0.0023011
+Phase1,Random,Selection Sort,50,0,0.00357466
+Phase1,Nearly Sorted,Insertion Sort,50,0,0.00026579
+Phase1,Nearly Sorted,Selection Sort,50,0,0.00338161
+Phase2,Top 500,Full Heap Sort,100000,500,28.8406
+Phase2,Top 500,Build Heap + Extract,100000,500,2.6011
+Phase3,Postal Codes,Heap Sort,1000000,0,362.329
+Phase3,Postal Codes,Radix Sort,1000000,0,108.369
+Crossover,Postal Codes,Heap Sort,10000,0,2.2615
+Crossover,Postal Codes,Radix Sort,10000,0,0.9953
+Crossover,Postal Codes,Heap Sort,50000,0,13.4794
+Crossover,Postal Codes,Radix Sort,50000,0,5.5536
+Crossover,Postal Codes,Heap Sort,100000,0,28.4627
+Crossover,Postal Codes,Radix Sort,100000,0,10.8047
+Crossover,Postal Codes,Heap Sort,250000,0,87.4683
+Crossover,Postal Codes,Radix Sort,250000,0,25.2104
+Crossover,Postal Codes,Heap Sort,500000,0,170.198
+Crossover,Postal Codes,Radix Sort,500000,0,50.8754
+Crossover,Postal Codes,Heap Sort,1000000,0,351.433
+Crossover,Postal Codes,Radix Sort,1000000,0,97.8305
